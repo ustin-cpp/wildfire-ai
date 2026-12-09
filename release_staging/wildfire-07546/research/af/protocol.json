@@ -1,0 +1,48 @@
+{
+  "configuration_frozen": {
+    "iterations": 300,
+    "depth": 6,
+    "learning_rate": 0.08,
+    "loss_function": "Logloss",
+    "random_seed": 20260918,
+    "thread_count": 8,
+    "l2_leaf_reg": 5,
+    "nan_mode": "Min",
+    "allow_writing_files": false,
+    "verbose": false
+  },
+  "features": "all 70; one global threshold; original background sampling; no HNM",
+  "folds": {
+    "0": {
+      "chips": 83,
+      "positive_pixels": 1988,
+      "night_chips": 25
+    },
+    "1": {
+      "chips": 87,
+      "positive_pixels": 1950,
+      "night_chips": 25
+    },
+    "2": {
+      "chips": 83,
+      "positive_pixels": 1975,
+      "night_chips": 26
+    },
+    "3": {
+      "chips": 83,
+      "positive_pixels": 1920,
+      "night_chips": 26
+    },
+    "4": {
+      "chips": 84,
+      "positive_pixels": 1892,
+      "night_chips": 25
+    }
+  },
+  "groups": 70,
+  "split_seed": 20260920,
+  "threshold": "maximize pooled OOF micro-F1; selected before test inference; test labels unavailable",
+  "metric_warning": "OOF F1 tuned for threshold and uses all development data, not independent generalization estimate",
+  "group_limit": "identical spatial tiles grouped; dates shared across groups and adjacent/overlapping tiles may remain dependent",
+  "score_transfer_limit": "OOF models train on 4/5 groups; full-fit score calibration can differ"
+}

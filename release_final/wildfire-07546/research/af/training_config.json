@@ -1,0 +1,15 @@
+{
+  "iterations": 300,
+  "depth": 6,
+  "learning_rate": 0.08,
+  "loss_function": "Logloss",
+  "random_seed": 20260918,
+  "thread_count": 8,
+  "l2_leaf_reg": 5,
+  "nan_mode": "Min",
+  "allow_writing_files": false,
+  "verbose": false,
+  "sample_pixels": 840684,
+  "positive_pixels": 9725,
+  "chips": 420
+}

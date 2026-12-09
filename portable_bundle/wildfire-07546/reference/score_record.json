@@ -1,0 +1,14 @@
+{
+  "reported_by": "user",
+  "reported_value": 0.7546,
+  "reported_date": "2026-09-19",
+  "score_type": "not independently clarified",
+  "component_metrics": null,
+  "submission_sha256": "2ff3b2f3a4f2abd434f253850a99f214ef2b44f37d085951fae86842cd76920a",
+  "source_submission": "submission-v3-severity",
+  "previous_reported_value": 0.7538,
+  "absolute_improvement": 0.0008,
+  "initial_reported_value": 0.7454,
+  "cumulative_improvement": 0.0092,
+  "association": "User reported result immediately after delivery of submission-v3-severity; no platform receipt independently verified."
+}

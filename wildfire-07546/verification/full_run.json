@@ -1,0 +1,33 @@
+{
+  "rows": 447,
+  "chips": 269,
+  "af_chips": 180,
+  "bs_chips": 89,
+  "exact_template_keys": true,
+  "rle_valid": true,
+  "nonoverlapping_classes": true,
+  "empty_rle_rows": 54,
+  "class_pixels": {
+    "af": [
+      3853
+    ],
+    "bs": [
+      2333186,
+      1747210,
+      746496
+    ]
+  },
+  "submission_sha256": "2ff3b2f3a4f2abd434f253850a99f214ef2b44f37d085951fae86842cd76920a",
+  "version": "0.7546",
+  "model_config_hashes": {
+    "models/af/features.json": "2cf0612387c5c5af8d0dde662b70c662b0480de423e009478da996ed6fc7698e",
+    "models/af/model.cbm": "5803ff721a1b37664badbb2f59be8422cff71a717fdde78e4715653f8753e722",
+    "models/af/threshold.json": "f45b4fbcdbbf42855b17c51048b1857aebf1bcda3f1a3e45c5e063930e2b59f3",
+    "models/bs/features.json": "4486e1f35170d557518df567840c216075bc486452d27a727134bdc76aee826f",
+    "models/bs/model.cbm": "59f06c356aea8fc1accc8364f7f2551dcdbabda7346dd7afed9c9f0ad50ecbf8",
+    "models/bs/threshold.json": "b722649f99264579e3bdb0d75e9043f4971e724192eb27015e07c89a03670817",
+    "config.json": "00067bac0190de07062823aadffcb18a90037507bde716175e3d0d065e6884bd"
+  },
+  "mask_roundtrip": true,
+  "reference_exact_match": true
+}

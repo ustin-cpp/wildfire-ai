@@ -1,0 +1,4 @@
+numpy==2.5.3
+scipy==1.18.1
+rasterio==1.5.1
+catboost==1.2.10

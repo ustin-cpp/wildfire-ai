@@ -1,0 +1,27 @@
+.venv/
+.venv_bam/
+.venv_npu/
+data/
+tmp/
+output/
+.deck-build/
+.chart-data-*/
+results/
+**/__pycache__/
+**/*.pyc
+experiments/bs_improvement/cache*/
+experiments/bs_improvement/predictions*/
+experiments/bam_cd_transfer/weights/
+experiments/bam_cd_transfer/predictions*/
+
+# Local test inputs and generated or packaged artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.csv
+
+# Generated experiment runs and model or prediction outputs
+experiments/**/runs/
+experiments/**/weights/
+experiments/**/predictions*/

@@ -1,0 +1,49 @@
+{
+  "kind": "object_filter",
+  "purpose": "final_fit",
+  "base_decision": {
+    "threshold": 0.85,
+    "minimum_component_pixels": 25,
+    "connectivity": 8,
+    "severity_weights": [
+      2.0,
+      1.5,
+      1.0
+    ]
+  },
+  "object_threshold": 0.4,
+  "object_score_clip": [
+    0,
+    1
+  ],
+  "selected_on": "development_calibration",
+  "refit_on": "all_224_labelled_BS_chips",
+  "derivation": {
+    "manifest_sha256": "66c40b6df772d86acd72f1f5480a6d7450ad3bf868d4575141f99a93b1ffc8a3",
+    "decision_sha256": "6462662282fbedbbf866c6de171178edf0a09fe8c619de9abbf3c4aa326a5067",
+    "validation_report_sha256": "75907356c794b1bf4d911d69ed9fe1069c81f0e3a28b380c772b6fc9a4333998",
+    "validated_delta_BS_score_contribution": 0.008749382278398998,
+    "provenance": {
+      "base_model_sha256": "db61d5d4ca89c3333cdad6586e7dc5dec3975cff0a7de392dfc1d86ff87b9b7a",
+      "feature_source_sha256": "05bb4c7f52c0da853ec21089e606b83dc92c38757a205f879f395414a9261d5b",
+      "object_feature_source_sha256": "0c8a9a257a133a77d9e3024d9a3867ebd7362dfcaca3561fbfcefb5745b2caf7",
+      "manifest_sha256": "66c40b6df772d86acd72f1f5480a6d7450ad3bf868d4575141f99a93b1ffc8a3",
+      "cache_metadata_sha256": "e730998fe4a59abf05aba8fef5639f368c2f527df9d0a11e3a52ecdb394b9bd1",
+      "orchestrator_source_sha256": "e0d009f361d22d547f1cef0fed1d9dc595ad6918be8c798aed9fb64e5e0302db",
+      "model_sha256": "2ada4c2869861807c1bd1377c50cc4ea38c2cd639eda071f9c5f5db0a8538b13"
+    }
+  },
+  "provenance": {
+    "base_model_sha256": "7b2058de1ef95372d9f0ab94d024af4bcbde24e1ef80c08e00111ce777540431",
+    "model_sha256": "50eef178c2cd939f39997dee483b1c11f4778e2e15f4fe5db9e84346ca6bb33f",
+    "pixel_features_sha256": "4e548aeade045e08fcf3b00efee49b533977be6da4df14ceb0aac41566d0af6d",
+    "object_features_sha256": "a94bd03e1f4fe941d9229c122d71ad873a1038a69e033d0012b26205cb3438c1",
+    "final_fit_manifest_sha256": "7e2b54095838b1d876c233a03fa14e6e786fa62116a3fcc9447620d07bf0d64e",
+    "feature_source_sha256": "05bb4c7f52c0da853ec21089e606b83dc92c38757a205f879f395414a9261d5b",
+    "object_feature_source_sha256": "0c8a9a257a133a77d9e3024d9a3867ebd7362dfcaca3561fbfcefb5745b2caf7",
+    "orchestrator_source_sha256": "e0d009f361d22d547f1cef0fed1d9dc595ad6918be8c798aed9fb64e5e0302db",
+    "sampler_source_sha256": "5cfebfb1bf54af6f09f25806819b79125d5a90d1cdd1c2d8dddbc9942a75f774",
+    "final_refit_source_sha256": "837cd901179120a693ac9905b64662a18181d2a7cf44f3a2210250036a2466a0"
+  },
+  "warning": "Decision settings are inherited without retuning. Development holdout metrics do not independently evaluate these refitted models."
+}

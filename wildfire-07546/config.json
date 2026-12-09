@@ -1,0 +1,19 @@
+{
+  "version": "0.7546",
+  "af": {
+    "threshold": 0.4297192394733429,
+    "features": 70
+  },
+  "bs": {
+    "threshold": 0.8500000238418579,
+    "features": 95,
+    "minimum_component_pixels": 125,
+    "connectivity": 8,
+    "severity_weights": [
+      2.0,
+      1.5,
+      1.0
+    ]
+  },
+  "reference_submission_sha256": "2ff3b2f3a4f2abd434f253850a99f214ef2b44f37d085951fae86842cd76920a"
+}

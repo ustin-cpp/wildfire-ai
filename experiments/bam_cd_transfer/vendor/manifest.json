@@ -1,0 +1,91 @@
+{
+  "repository": "https://github.com/Orion-AI-Lab/FLOGA",
+  "commit": "0efa4b37ca665259a69273b33b0d9f9e91421d3f",
+  "commit_url": "https://github.com/Orion-AI-Lab/FLOGA/commit/0efa4b37ca665259a69273b33b0d9f9e91421d3f",
+  "license": "MIT",
+  "preservation": "Official source files and LICENSE are copied byte-for-byte, without architectural edits.",
+  "files": [
+    {
+      "path": "models/bam_cd/model.py",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/models/bam_cd/model.py",
+      "bytes": 6492,
+      "sha256": "4ab0979c6aabb59f80a35632595760a6a5b7af325a6eceffbfae13fd7b0cb443"
+    },
+    {
+      "path": "models/bam_cd/initialization.py",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/models/bam_cd/initialization.py",
+      "bytes": 2910,
+      "sha256": "3719d04590cd22d5d695141a09773d435c3379710e9066343a54431fe4b7e2ec"
+    },
+    {
+      "path": "models/bam_cd/resnet.py",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/models/bam_cd/resnet.py",
+      "bytes": 9647,
+      "sha256": "4d572079e0b538de5481921b6f2c2d8cbaa73cbc5db64d27f03cfe24b50b36d6"
+    },
+    {
+      "path": "models/bam_cd/encoders_base.py",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/models/bam_cd/encoders_base.py",
+      "bytes": 1889,
+      "sha256": "ed369643bd12e791233e607da292690eb9586f44016baae79431ce6d1a1d2f6d"
+    },
+    {
+      "path": "models/bam_cd/_utils.py",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/models/bam_cd/_utils.py",
+      "bytes": 1839,
+      "sha256": "419cfbe800f9d98602ac1e2de43b5fa32b4f7b621685a6e31e87fa4a3a7d4506"
+    },
+    {
+      "path": "models/bam_cd/decoder.py",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/models/bam_cd/decoder.py",
+      "bytes": 3666,
+      "sha256": "4b9f3762577c1c54fcb4d91a8ed0c8ba19b870f6bde8bdf161d1dcf09916f33c"
+    },
+    {
+      "path": "models/bam_cd/heads.py",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/models/bam_cd/heads.py",
+      "bytes": 505,
+      "sha256": "79a7968ac97517473aced2c6777b023df61952e042ca4a36a8f72b2b5af37b3a"
+    },
+    {
+      "path": "models/bam_cd/modules.py",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/models/bam_cd/modules.py",
+      "bytes": 3747,
+      "sha256": "e3e7ab2d97ff8ced040d10f0bb5ff92b0a770734b29cf4dd4111e17b6002037a"
+    },
+    {
+      "path": "LICENSE",
+      "source_url": "https://raw.githubusercontent.com/Orion-AI-Lab/FLOGA/0efa4b37ca665259a69273b33b0d9f9e91421d3f/LICENSE",
+      "bytes": 1066,
+      "sha256": "7846277ca8804cd23cc51a4d94d9ad8ab7eec684ab6390353c591a2b6d8553c4"
+    }
+  ],
+  "generated_package_markers": [
+    {
+      "path": "models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "models/bam_cd/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "static_review": {
+    "external_source_executed": false,
+    "module_top_level_network_or_system_calls_found": false,
+    "conditional_download": "initialization.get_encoder calls torch.utils.model_zoo.load_url when weights is not None; BAM_CD defaults encoder_weights to imagenet. Pass encoder_weights=None to prevent implicit weight downloads.",
+    "required_imports": [
+      "torch",
+      "torchvision",
+      "timm",
+      "einops",
+      "pretrainedmodels"
+    ],
+    "optional_imports": [
+      "inplace_abn"
+    ],
+    "downloaded_model_weights": false
+  }
+}

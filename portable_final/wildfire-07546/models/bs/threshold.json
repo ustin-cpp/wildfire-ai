@@ -1,0 +1,42 @@
+{
+  "threshold": 0.8500000238418579,
+  "selected_on": "4-fold grouped OOF over all 224 labelled chips",
+  "oof_metrics_threshold_tuned": {
+    "IoU_burn": 0.5722747832768469,
+    "IoU_severity": [
+      0.41536052723743744,
+      0.5920980643535655,
+      0.7539660329826983
+    ],
+    "mIoU_sev": 0.5871415415245671,
+    "BS_score_contribution": 0.3764386366042665,
+    "normalized_BS_quality": 0.5791363640065639,
+    "confusion_matrix": [
+      [
+        49011441,
+        2341168,
+        1137811,
+        320835
+      ],
+      [
+        313071,
+        1978211,
+        67949,
+        3640
+      ],
+      [
+        34695,
+        58245,
+        2030264,
+        69067
+      ],
+      [
+        5125,
+        352,
+        30901,
+        1317481
+      ]
+    ]
+  },
+  "independent_validation": false
+}

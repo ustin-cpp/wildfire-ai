@@ -1,0 +1,21 @@
+{
+  "model": {
+    "iterations": 250,
+    "depth": 6,
+    "learning_rate": 0.08,
+    "loss_function": "MultiClass",
+    "random_seed": 20260921,
+    "thread_count": 8,
+    "l2_leaf_reg": 5,
+    "nan_mode": "Min",
+    "allow_writing_files": false,
+    "verbose": false
+  },
+  "features": 95,
+  "sampling": "unchanged up to 1024 per class per chip",
+  "oof": "4 folds grouped by post date and checked by event, all 224 labelled chips; full-chip evaluation",
+  "threshold_selection": "maximize pooled OOF .35 IoU_burn + .30 mIoU_sev, fixed grid .05-.95",
+  "limitation": "OOF threshold-tuned estimates are not independent validation; no longer a holdout after final training on all labels; no geographic grouping",
+  "postprocessing": "none; no cloud masking or component removal",
+  "test": "used only after threshold frozen"
+}

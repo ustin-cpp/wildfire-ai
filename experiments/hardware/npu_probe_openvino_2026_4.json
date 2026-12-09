@@ -1,0 +1,150 @@
+{
+  "status": "verification_failed",
+  "started_utc": "2026-09-19T13:00:03.355506+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "script_sha256": "6bc73a0e551d21dc0db3c47846ce5dbf87f97957efbb0d85724ef4a6eed483fc",
+  "driver_or_system_changes": false,
+  "full_bamcd_model_tested": false,
+  "training_tested": false,
+  "npu_execution_verified": false,
+  "limitations": [
+    "Only a small static batch-1 convolution graph is tested.",
+    "Successful inference does not prove BAM-CD conversion, operator coverage, accuracy or speed.",
+    "This OpenVINO test performs inference, not model training.",
+    "NPU is selected explicitly; AUTO and HETERO fallback are not enabled."
+  ],
+  "sources": [
+    "https://www.intel.com/content/www/us/en/products/sku/237330/intel-core-ultra-5-processor-125u-12m-cache-up-to-4-30-ghz/specifications.html",
+    "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.html",
+    "https://github.com/openvinotoolkit/openvino/blob/master/src/plugins/intel_npu/README.md"
+  ],
+  "hardware": {
+    "drivers": [
+      {
+        "DeviceName": "Intel(R) AI Boost",
+        "DriverVersion": "32.0.100.4240",
+        "DriverDate": "/Date(1756425600000)/",
+        "Manufacturer": "Intel Corporation",
+        "InfName": "oem171.inf",
+        "IsSigned": true
+      }
+    ],
+    "devices": [
+      {
+        "Name": "Intel(R) AI Boost",
+        "Manufacturer": "Intel Corporation",
+        "Service": "npu",
+        "Status": "OK",
+        "ConfigManagerErrorCode": 0
+      }
+    ]
+  },
+  "versions": {
+    "openvino": "2026.4.0",
+    "numpy": "2.5.3",
+    "openvino-telemetry": "2025.2.0"
+  },
+  "openvino_runtime_version": "2026.4.0-22959-99c81491cc3-releases/2026/4",
+  "available_devices": [
+    "CPU",
+    "GPU",
+    "NPU"
+  ],
+  "cpu_name": "Intel(R) Core(TM) Ultra 5 125U",
+  "npu_enumerated": true,
+  "npu_properties": {
+    "FULL_DEVICE_NAME": "Intel(R) AI Boost",
+    "NPU_DRIVER_VERSION": 1004240,
+    "NPU_DEVICE_ARCHITECTURE": {
+      "unavailable": "RuntimeError: Exception from src\\inference\\src\\cpp\\core.cpp:268:\nException from src\\inference\\src\\dev\\plugin.cpp:112:\nException from src\\plugins\\intel_npu\\src\\plugin\\src\\plugin_property_manager.cpp:731:\nUnsupported configuration key: NPU_DEVICE_ARCHITECTURE\n\n\n"
+    }
+  },
+  "graph": {
+    "name": "npu_static_segmentation_probe",
+    "batch": 1,
+    "input_shape": [
+      1,
+      18,
+      64,
+      64
+    ],
+    "output_shape": [
+      1,
+      4,
+      64,
+      64
+    ],
+    "input_dtype": "float32",
+    "operations": [
+      "Conv2D 18->16 kernel3",
+      "ReLU",
+      "Conv2D 16->4 kernel1"
+    ],
+    "seed": 20260919,
+    "sample_sha256": "4f62eef3a0559ecc035889c2ff8c25bccb9d2a5ee255830475dd0c5e47d6934f",
+    "weights_sha256": "a8bd6ba136ec778d499cbd5c8efd9b5798970a136f0d5aa31e98a5d3536978e3"
+  },
+  "cpu_compile_seconds": 0.04452870000022813,
+  "cpu_timing": {
+    "warmup_iterations": 3,
+    "measured_iterations": 10,
+    "median_ms": 0.321449999773904,
+    "minimum_ms": 0.30359999982465524,
+    "maximum_ms": 0.3556000001481152,
+    "individual_ms": [
+      0.3556000001481152,
+      0.3296000004411326,
+      0.3151000000798376,
+      0.3157999999530148,
+      0.30700000024808105,
+      0.30359999982465524,
+      0.3434999998717103,
+      0.3380999996807077,
+      0.3270999995947932,
+      0.3083000001424807
+    ],
+    "scope": "This small synthetic graph only; not a wildfire-model speed estimate."
+  },
+  "cpu_execution_devices": [
+    "CPU"
+  ],
+  "stage": "complete",
+  "npu_compile_seconds": 0.3598208000003069,
+  "npu_execution_devices": "NPU",
+  "npu_compiler_type": "CompilerType.DRIVER",
+  "npu_timing": {
+    "warmup_iterations": 3,
+    "measured_iterations": 10,
+    "median_ms": 0.7048500001474167,
+    "minimum_ms": 0.6465999995270977,
+    "maximum_ms": 0.8483999999953085,
+    "individual_ms": [
+      0.8331999997608364,
+      0.7313000005524373,
+      0.6635999998252373,
+      0.6630999996559694,
+      0.6465999995270977,
+      0.7082000001901179,
+      0.6974000007176073,
+      0.8483999999953085,
+      0.794599999608181,
+      0.7015000001047156
+    ],
+    "scope": "This small synthetic graph only; not a wildfire-model speed estimate."
+  },
+  "comparison": {
+    "shape_matches": true,
+    "finite_output": true,
+    "absolute_tolerance": 0.002,
+    "relative_tolerance": 0.01,
+    "within_tolerance": true,
+    "max_absolute_difference": 4.4463202357292175e-05,
+    "mean_absolute_difference": 6.5839885792229325e-06,
+    "output_standard_deviation": 0.01956416666507721,
+    "cpu_output_sha256": "b0e2acc7baccbe8f859e03f510df56f7c344184bac18b76d6a695e7e3206b35d",
+    "npu_output_sha256": "ff507dae451ad3a59240d253cd78cb18c912dc3d7afa891dc308e20cb67c46c9"
+  },
+  "completed_utc": "2026-09-19T13:00:13.621646+00:00",
+  "total_seconds": 10.266423599999143
+}

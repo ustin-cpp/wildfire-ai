@@ -1,0 +1,20 @@
+name: wildfire-api
+
+services:
+  wildfire-api:
+    build: .
+    image: wildfire-api:0.7546-service
+    ports:
+      - "8080:8080"
+    environment:
+      MODEL_THREADS: "4"
+      BS_MODEL_VARIANT: improved
+      MAX_UPLOAD_BYTES: "2147483648"
+      JOBS_DIR: /tmp/wildfire-jobs
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=4g,mode=1777
+    security_opt:
+      - no-new-privileges:true

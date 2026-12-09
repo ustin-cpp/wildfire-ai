@@ -1,0 +1,17 @@
+.git
+.venv
+.venv_*
+data
+tmp
+results
+experiments
+research
+tools
+**/__pycache__
+**/*.pyc
+*.zip
+*.tar
+*.tar.gz
+catalog
+Dockerfile
+docker-compose.yml

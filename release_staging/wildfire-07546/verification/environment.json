@@ -1,0 +1,18 @@
+{
+  "platform": "Windows",
+  "python": "3.12.14",
+  "libraries": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "rasterio": "1.5.1",
+    "catboost": "1.2.10"
+  },
+  "threads": 8,
+  "unit_tests_passed": 6,
+  "full_inference_runs": 2,
+  "full_inference_chips_per_run": 269,
+  "unpacked_archive_run_from_other_working_directory": true,
+  "reference_byte_identical": true,
+  "submission_sha256": "2ff3b2f3a4f2abd434f253850a99f214ef2b44f37d085951fae86842cd76920a",
+  "installation_scope": "tested using existing installed dependencies at pinned versions; fresh pip download/installation and other operating systems not tested"
+}

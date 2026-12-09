@@ -1,0 +1,12 @@
+{
+  "threshold": 0.4297192394733429,
+  "selected_on": "5-fold grouped OOF over all 420 train chips",
+  "oof_metrics_threshold_tuned": {
+    "tp": 9460,
+    "fp": 534,
+    "fn": 265,
+    "precision": 0.9465679407644587,
+    "recall": 0.9727506426735218,
+    "f1": 0.9594807038896496
+  }
+}
